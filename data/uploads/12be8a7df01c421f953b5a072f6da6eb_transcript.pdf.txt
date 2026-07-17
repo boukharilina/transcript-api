@@ -1,0 +1,14 @@
+State University
+Official Academic Transcript
+Student Name: Jane Doe
+Student ID: S1029384
+University: State University
+Program: B.Sc. Computer Science
+Fall 2023
+Mathematics I           A    3
+Intro to Programming    A-   4
+Physics for Engineers   B+   3
+Spring 2024
+Data Structures         A    4
+Linear Algebra          B    3
+Cumulative GPA: 3.72
